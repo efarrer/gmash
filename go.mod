@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/kr/pty v1.1.8
-	github.com/stretchr/testify v1.1.4
+	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.62.0
 )
 
@@ -14,6 +14,7 @@ require (
 	github.com/google/go-cmp v0.6.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/yuin/goldmark v1.4.13 // indirect
+	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
