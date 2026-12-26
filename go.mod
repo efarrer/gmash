@@ -1,12 +1,26 @@
 module github.com/efarrer/gmash
 
-go 1.12
+go 1.26.0
 
 require (
-	github.com/davecgh/go-spew v1.1.0 // indirect
 	github.com/kr/pty v1.1.8
-	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/stretchr/testify v1.1.4
-	golang.org/x/crypto v0.0.0-20170606163016-e7ba82683099
-	golang.org/x/sys v0.0.0-20190801041406-cbf593c0f2f3 // indirect
+	golang.org/x/crypto v0.62.0
+)
+
+require (
+	github.com/creack/pty v1.1.7 // indirect
+	github.com/davecgh/go-spew v1.1.0 // indirect
+	github.com/google/go-cmp v0.6.0 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	github.com/yuin/goldmark v1.4.13 // indirect
+	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/telemetry v0.0.0-20261116191925-e77a43154acb // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/xerrors v0.0.0-20190717185122-a985d3407aa7 // indirect
 )
